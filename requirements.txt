@@ -10,7 +10,7 @@ homeassistant>=2026.10.1
 # Linting and formatting
 ruff>=0.17.0
 pylint>=4.1.2
-mypy>=2.4.0
+mypy>=2.5.0
 
 # Pre-commit
 pre-commit>=4.6.1
