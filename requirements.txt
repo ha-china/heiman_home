@@ -5,7 +5,7 @@ heiman-connect==1.0.34
 pytest>=9.1.1
 pytest-cov>=7.1.0
 pytest-asyncio>=1.4.0
-homeassistant>=2026.10.1
+homeassistant>=2026.12.3
 
 # Linting and formatting
 ruff>=0.17.0
